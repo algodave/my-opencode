@@ -1,6 +1,5 @@
 ---
 description: Extracts Transcript and Frames from a Video and posts them to a GitLab issue as a comment.
-model: anthropic/claude-sonnet-5
 ---
 
 The GitLab CLI tool is essential to perform this command. Request installation and abort the whole process when the `glab` command is not present and configured. Use the `find-docs` skill if you need help using the GitLab CLI.
