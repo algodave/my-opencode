@@ -4,3 +4,12 @@
 * Prefer granular one-line commits in most cases. When changes are quite inter-dependent and non-trivial to split in granular commits, use multi-line commit message. Never exceed 12 lines total for a commit message.
 * Keep code comments minimal: only add a comment when it explains something non-obvious (why, not what). Don't add comments that just restate what the code already says clearly.
 * Do not retain tests solely asserting the removal of an attribute, method, business logic rule, or other behavior. Keep absence assertions only when presence or behavior varies under different supported conditions, so the assertion tests a meaningful ongoing rule rather than a completed removal.
+
+## Cinderblock — Product and Project Context
+
+* Cinderblock is a software product with three components: a Rails backend, a hybrid Ember/Vue frontend, and a Flutter mobile app.
+* Algonauti maintains the backend and frontend projects. A separate team develops the mobile app; account for this ownership boundary when proposing changes that affect mobile behavior or shared APIs.
+* Project management takes place on an Algonauti-owned, self-hosted GitLab instance, under the `cinderblock` group.
+* The `requirements` project in that group is the shared issue tracker for all kinds of issues across all three product components, not just cross-component requirements. Track issues there rather than in the individual code repositories.
+* After triage, issues receive labels identifying the affected component: `BE` for backend, `FE` for frontend, and `MOB` for mobile. An issue without a component label may not have been triaged yet; do not infer its scope from the absence of labels.
+* Local Cinderblock projects are located under `~/git/cinderblock`. Look there when locating the backend and frontend repositories on this development machine.
