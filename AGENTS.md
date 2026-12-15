@@ -5,6 +5,11 @@
 * Keep code comments minimal: only add a comment when it explains something non-obvious (why, not what). Don't add comments that just restate what the code already says clearly.
 * Do not retain tests solely asserting the removal of an attribute, method, business logic rule, or other behavior. Keep absence assertions only when presence or behavior varies under different supported conditions, so the assertion tests a meaningful ongoing rule rather than a completed removal.
 
+# Testing Rules
+
+* Cover each behavior at the lowest layer that owns it. Exercise meaningful branches through that layer’s public interface, and assert observable results rather than private method calls.
+* At the caller, use representative cases to verify the wiring and cover behavior the caller owns: input preparation, routing, transaction boundaries, enqueueing, and failure handling. Do not repeat a lower-layer case unless the higher-level test can catch a distinct integration regression.
+
 # Tool Rules
 
 * Whenever you need to interact with a GitLab instance, prefer using the GitLab CLI tool (`glab` command). Request installation if that's missing; use the `find-docs` skill if you need to learn how to use the GitLab CLI.
