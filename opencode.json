@@ -3,6 +3,14 @@
   "share": "manual",
   "autoupdate": false,
   "plugins": ["opencode-models-discovery"],
+  "mcp": {
+    "servers": {
+      "figma": {
+        "type": "remote",
+        "url": "https://mcp.figma.com/mcp"
+      }
+    }
+  },
   "providers": {
     "algonauti": {
       "package": "@opencode-ai/ai/providers/openai-compatible",
