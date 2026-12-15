@@ -104,5 +104,10 @@
         }
       }
     }
+  },
+  "agents": {
+    "title": {
+      "model": "algonauti/algodave/gpt-6-chat-thinking"
+    }
   }
 }
