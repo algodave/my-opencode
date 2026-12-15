@@ -12,6 +12,7 @@
 
 # Tool Rules
 
+* Use `timeout: 720000` (12 minutes) for shell commands by default. Set a longer timeout when a command is expected to take more than 12 minutes.
 * Whenever you need to interact with a GitLab instance, prefer using the GitLab CLI tool (`glab` command). Request installation if that's missing; use the `find-docs` skill if you need to learn how to use the GitLab CLI.
 
 ## Cinderblock — Product and Project Context
