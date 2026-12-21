@@ -3,12 +3,12 @@
 * Always use `git-commit` skill when crafting git commits.
 * Prefer granular one-line commits in most cases. When changes are quite inter-dependent and non-trivial to split in granular commits, use multi-line commit message. Never exceed 12 lines total for a commit message.
 * Keep code comments minimal: only add a comment when it explains something non-obvious (why, not what). Don't add comments that just restate what the code already says clearly.
-* Do not retain tests solely asserting the removal of an attribute, method, business logic rule, or other behavior. Keep absence assertions only when presence or behavior varies under different supported conditions, so the assertion tests a meaningful ongoing rule rather than a completed removal.
 
 # Testing Rules
 
 * Cover each behavior at the lowest layer that owns it. Exercise meaningful branches through that layer’s public interface, and assert observable results rather than private method calls.
 * At the caller, use representative cases to verify the wiring and cover behavior the caller owns: input preparation, routing, transaction boundaries, enqueueing, and failure handling. Do not repeat a lower-layer case unless the higher-level test can catch a distinct integration regression.
+* Use temporary tests during development to verify the removal of an attribute, method, business rule, or other behavior. Once the removal is verified, discard tests or assertions whose sole purpose is to confirm it; do not commit them. Keep absence assertions when they verify behavior that still varies across supported conditions.
 
 # Tool Rules
 
